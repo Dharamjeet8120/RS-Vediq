@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "/admin/dashboard", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/admin/assets/:file*", "destination": "/assets/:file*" },
+    { "source": "/admin/img/:file*", "destination": "/img/:file*" },
+    { "source": "/admin/:path*", "destination": "/index.html" }
+  ]
+}

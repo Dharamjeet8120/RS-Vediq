@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/:path((?!assets/|img/).*)", "destination": "/index.html" }
+  ]
+}
